@@ -29,3 +29,6 @@
 /* Executive portrait on homepage and AI leadership page */
 .hero-aside .executive-photo{display:block;width:min(100%,240px);height:auto;aspect-ratio:413/532;object-fit:cover;object-position:center top;border:3px solid var(--gold);border-radius:10px;margin:0 auto 20px;box-shadow:0 14px 30px rgba(0,0,0,.18)}
 @media(max-width:760px){.hero-aside .executive-photo{width:min(65vw,200px)}}
+
+/* Governance additions */
+.table-wrap{overflow-x:auto}.skills{width:100%;border-collapse:collapse;background:white;min-width:620px}.skills th,.skills td{text-align:left;padding:14px;border:1px solid #dce1e7;vertical-align:top}.skills th{background:var(--navy);color:white}.current-role{color:#e5d6a4;font-size:1rem}.article-reading{max-width:920px;margin:auto}.article-reading h1{font-size:clamp(2.4rem,5vw,4rem);margin-top:25px}nav{gap:16px}.brand{flex-shrink:0}@media(max-width:1100px){.site-header .menu{display:block;background:none;color:white;border:0;font-size:1.5rem}.site-header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);padding:20px;flex-direction:column;align-items:flex-start}.site-header nav.open{display:flex}}
